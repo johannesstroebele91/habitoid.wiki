@@ -1,12 +1,12 @@
 _Based on research, I identified 3 major habit types_
 
-# Short Summary
+# 1. Short Concept Summary
 
 * **Event-Habits:** Focus on specific triggers or contexts that initiate the behavior. These are often situational and may be influenced by emotional states or motivations, but are primarily defined by an event or context.
 * **Time-Habits:** Emphasize temporal planning and regularity. These habits follow a fixed schedule or interval and are less dependent on external events or emotional states.
 * **Goal-Habits:** Focus on achieving long-term goals and systematically pursuing these goals. They are often driven by an overarching goal, not necessarily by temporal or situational triggers.
 
-# Long Summary
+# 2. Long Concept Summary
 
 ## **Event-/Context-/State-/Motivational-/Reactive-Habit**
 A habit that is triggered reactively by specific events, contextual conditions, emotional or physical states, or by motivations and rewards:
