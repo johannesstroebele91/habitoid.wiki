@@ -11,7 +11,7 @@ Emphasize temporal planning and regularity. These habits follow a fixed schedule
 **Goal-Oriented Habits:**  
 Focus on achieving long-term goals and systematically pursuing these goals. They are often driven by an overarching goal, not necessarily by temporal or situational triggers.
 
-## 2. Long Summary
+# Long Summary
 
 ### 2.1. **Event-Based Habit / Context-Based Habit / State-Based Habit / Motivational Habit:**
 A habit that is triggered by specific events, contextual conditions, emotional or physical states, or by motivations and rewards. This category includes:
