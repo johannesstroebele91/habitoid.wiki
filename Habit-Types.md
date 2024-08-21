@@ -13,7 +13,7 @@ Focus on achieving long-term goals and systematically pursuing these goals. They
 
 # Long Summary
 
-### 2.1. **Event-Based Habit / Context-Based Habit / State-Based Habit / Motivational Habit:**
+## **Event-Based Habit / Context-Based Habit / State-Based Habit / Motivational Habit:**
 A habit that is triggered by specific events, contextual conditions, emotional or physical states, or by motivations and rewards. This category includes:
 
 - **Event-Based:** Routines performed after specific events (e.g., checking if all lights are off when leaving the house).
@@ -27,7 +27,7 @@ A habit that is triggered by specific events, contextual conditions, emotional o
 - **Measure Response Rate:** Track how often you meditated in response to stress (e.g., 2 out of 3 times).
 - **Consistency Feedback:** Provide feedback on the consistency of the response, with positive reinforcement for maintaining the habit.
 
-### 2.2. **Time-Based Habit / Regular Habit:**
+## **Time-Based Habit / Regular Habit:**
 A habit performed at specific times or in regular intervals. This type includes:
 
 - **Time-Based:** Habits executed at predefined times (e.g., going for a jog every day at 7 AM and 6 PM).
@@ -39,7 +39,7 @@ A habit performed at specific times or in regular intervals. This type includes:
 - **Adherence Measurement:** Track how often you adhered to the schedule (e.g., 12 out of 14 times).
 - **Time Adherence:** Track how closely you adhered to the scheduled time (e.g., within 15 minutes).
 
-### 2.3. **Goal-Oriented Habit:**
+## **Goal-Oriented Habit:**
 A habit focused on achieving a long-term goal and not necessarily influenced by specific events, contexts, or motivations. This type includes:
 
 - **Goal-Directed:** Routines aimed at reaching a specific goal (e.g., walking 10,000 steps daily or learning 5 new vocabulary words weekly).
