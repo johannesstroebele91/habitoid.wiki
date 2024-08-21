@@ -1,11 +1,6 @@
-# 1. Brainstorming
+This example table was brainstormed for creating a concept to track habits: 
 
-- **Brush teeth:** Target limited 3 per day / Today: 2/3  
-  Weekly Goal: 5/7 / Monthly Goal: 20/30  
-- **Avoid perfectionism:** Unlimited target / Today: +5/-13  
-  Weekly Goal: 25/-31 / Monthly Goal: 65/-132  
-
-# 2. Brainstorming
+# Example Table
 
 | Problem                   | Type                | Metric        | Description                       | Today     | Last 7 Days                | Weekly Goal Progress | Monthly Goal Progress |
 |----------------------------|---------------------|---------------|-----------------------------------|-----------|----------------------------|-----------------------|-----------------------|
