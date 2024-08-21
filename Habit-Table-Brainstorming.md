@@ -2,13 +2,27 @@ This example table was brainstormed for creating a concept to track habits:
 
 # Example Table
 
-| Problem                   | Type                | Metric        | Description                       | Today     | Last 7 Days                | Weekly Goal Progress | Monthly Goal Progress |
-|----------------------------|---------------------|---------------|-----------------------------------|-----------|----------------------------|-----------------------|-----------------------|
-| I feel stressed            | Event-Based Habit   | Positive/Negative | Meditate when stressed            | +2/-0     | +10/-5, +7/-3              | 25/30 (Success Rate)  | 70/90 (Success Rate)  |
-| I want to stay hydrated     | Goal-Oriented Habit | Number Input  | Drink water 5 times a day          | 4/5       | 24/35, 25/30               | 30/35 (Complete)      | 120/150 (Complete)    |
-| I want to avoid perfectionism | Event-Based Habit   | Positive/Negative | Record instances of perfectionism | +3/-1     | +15/-7, +10/-5             | 30/40 (Progress)      | 80/100 (Progress)     |
-| I need regular breaks       | Time-Based Habit   | Checkbox      | Take breaks every 2 hours          | 6/6       | 40/42, 38/42               | 50/50 (Complete)      | 200/210 (Complete)    |
-| I want to achieve a fitness goal | Goal-Oriented Habit | Number Input | Exercise for 30 minutes daily      | 30/30     | 150/210, 200/210           | 210/210 (Complete)    | 900/900 (Complete)    |
-| I want to improve my sleep  | Time-Based Habit   | Checkbox      | Go to bed by 10 PM                 | 6/7       | 40/42, 35/42               | 45/50 (Complete)      | 160/210 (Complete)    |
-| I want to learn a new skill | Goal-Oriented Habit | Number Input  | Practice skill for 1 hour daily    | 60/60     | 400/420, 380/420           | 420/420 (Complete)    | 1800/1800 (Complete)  |
-| I want to achieve 70,000 steps | Goal-Oriented Habit | Number Input | Track steps for 70,000 per week    | 10,000/10,000 | 70,000/70,000           | 70,000/70,000 (Complete) | 280,000/280,000 (Complete) |
+| Problem                               | Reason                              | Solution                                        | Metric                    | Progress Today | Progress Last 7 Days | Progress for Week | Progress for Month |
+|---------------------------------------|-------------------------------------|-------------------------------------------------|---------------------------|----------------|----------------------|-------------------|---------------------|
+| I feel anxious in social situations   | To improve reaction to anxiety      | Practice deep breathing when anxious           | Positive/Negative Feedback | +3/-1          | +15/-6, +10/-8       | 18/25 (Success Rate) | 70/100 (Success Rate) |
+| I want to avoid perfectionism          | To manage unrealistic standards     | Record instances of perfectionism               | Positive/Negative Feedback | +2/-1          | +10/-4, +8/-5        | 20/30 (Progress)   | 60/90 (Progress)     |
+| I feel stressed at work                | To reduce stress levels             | Meditate or take deep breaths when stressed    | Positive/Negative Feedback | +4/-2          | +12/-6, +9/-4        | 22/30 (Success Rate) | 80/100 (Success Rate) |
+| I want to be more active               | To improve daily activity levels    | Walk 10 minutes every day                      | Positive/Negative Feedback | +1/-0          | +7/-3, +5/-2         | 10/14 (Success Rate) | 40/60 (Success Rate) |
+| I need to take a 10-minute walk every day | To ensure daily physical activity   | Walk for 10 minutes each day                   | Repetition Goal           | 10/10          | 70/70, 65/70         | 70/70 (Complete)  | 300/300 (Complete)   |
+| I want to do push-ups daily           | To build upper body strength         | Do push-ups 3 times a day                      | Repetition Goal           | 3/3            | 18/21, 21/21         | 21/21 (Complete)  | 90/90 (Complete)     |
+| I want to practice guitar for 30 minutes daily | To enhance musical skills        | Practice guitar for 30 minutes daily           | Repetition Goal           | 30/30          | 150/210, 200/210     | 210/210 (Complete) | 900/900 (Complete)   |
+| I want to learn new vocabulary words  | To enhance language skills           | Learn 5 new words daily                        | Repetition Goal           | 5/5            | 35/35, 30/35         | 35/35 (Complete)  | 150/150 (Complete)   |
+| I want to drink 2 liters of water a day| To stay hydrated                    | Track daily water intake                       | Completion Goal            | 1.5L/2L        | 12L/14L, 14L/14L     | 14L/14L (Complete) | 60L/60L (Complete)   |
+| I want to get 8 hours of sleep         | To improve overall health           | Set a bedtime reminder for 10 PM                | Completion Goal            | 7/8            | 45/49, 50/56         | 50/56 (Complete)  | 200/224 (Complete)   |
+| I want to achieve 10,000 steps a day  | To meet daily physical activity goals | Track daily steps                              | Completion Goal            | 10,000/10,000   | 70,000/70,000        | 70,000/70,000 (Complete) | 280,000/280,000 (Complete) |
+
+# Column Explanations
+
+- **Problem:** The challenge or issue the habit aims to address.
+- **Reason:** Why solving this problem is important.
+- **Solution:** Recommended actions to address the problem.
+- **Metric:** Type of progress tracking metric (dropdown with options: Positive/Negative Feedback, Repetition Goal, Completion Goal).
+- **Progress Today:** Progress made today (e.g., +2/-0, 3/3).
+- **Progress Last 7 Days:** Progress over the past 7 days (e.g., +10/-5, 18/21).
+- **Progress for Week:** Weekly progress towards the goal (e.g., +72/-46).
+- **Progress for Month:** Monthly progress towards the goal (e.g., +219/-90).
