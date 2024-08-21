@@ -1,47 +1,43 @@
-_Based on research, I identified 3 major habit types_
+Based on my research, 3 categories to measuer habits were identified:
+---
 
-# 1. Short Concept Summary
+## **1. Positive/Negative Feedback**
+This habit type involves reacting to specific triggers or situations and recording whether the response was positive or negative. 
 
-* **Event-Habits:** Focus on specific triggers or contexts that initiate the behavior. These are often situational and may be influenced by emotional states or motivations, but are primarily defined by an event or context.
-* **Time-Habits:** Emphasize temporal planning and regularity. These habits follow a fixed schedule or interval and are less dependent on external events or emotional states.
-* **Goal-Habits:** Focus on achieving long-term goals and systematically pursuing these goals. They are often driven by an overarching goal, not necessarily by temporal or situational triggers.
+### **Concept:**
+- **Event-Based:** Engage in a behavior after encountering a specific event (e.g., checking if all lights are off when leaving the house). 
+- **Context-Based:** Perform a habit in particular contexts or situations (e.g., taking notes after a meeting).
+- **State-Based:** Act based on emotional or physical states (e.g., meditating when feeling stressed).
+- **Motivational:** Complete a habit motivated by rewards or incentives (e.g., giving yourself a small treat for reaching a weekly goal).
 
-# 2. Long Concept Summary
+### **Measurement:**
+- **Track Triggers:** Record how frequently you experience the trigger (e.g., how often you feel stressed).
+- **Response Tracking:** Monitor how often you react positively or negatively to the trigger (e.g., did you meditate each time you felt stressed?).
+- **Feedback Review:** Assess and provide feedback on the consistency and quality of your reactions (e.g., rate if your responses were positive or negative).
 
-## **Event-/Context-/State-/Motivational-/Reactive-Habit**
-A habit that is triggered reactively by specific events, contextual conditions, emotional or physical states, or by motivations and rewards:
+---
 
-- **Event:** Routines performed after specific events (e.g., checking if all lights are off when leaving the house).
-- **Context:** Habits that occur in particular contexts or situations (e.g., taking notes after a meeting).
-- **State:** Behaviors dependent on physical or emotional states (e.g., doing a short meditation when stressed).
-- **Motivation:** Habits reinforced by rewards or motivation (e.g., treating yourself to a small gift after reaching a weekly goal).
+## **2. Repetition Goal**
+This habit type focuses on performing a specific action a set number of times each day or within a period.
 
-**Measurement:**
+### **Concept:**
+- **Fixed Number of Actions:** Complete a habit a predefined number of times each day (e.g., jogging three times a day).
 
-- **Track Stress Events:** Record how often you feel stressed (e.g., 3 times a day).
-- **Measure Response Rate:** Track how often you meditated in response to stress (e.g., 2 out of 3 times).
-- **Consistency Feedback:** Provide feedback on the consistency of the response, with positive reinforcement for maintaining the habit.
+### **Measurement:**
+- **Count Tracking:** Record the number of times the action is completed (e.g., how many times you jogged today).
+- **Adherence Check:** Track how well you stick to the set number of repetitions (e.g., did you jog as planned?).
+- **Consistency Monitoring:** Review if the habit was performed the required number of times across days or weeks.
 
-## **Time-/Interval-Habit**
-A habit performed at specific times or in regular intervals:
+---
 
-- **Time:** Habits executed at predefined times (e.g., going for a jog every day at 7 AM and 6 PM).
-- **Interval:** Behaviors carried out according to a fixed schedule or interval, independent of specific events or contexts (e.g., taking a short break every 2 hours).
+## **3. Completion Goal**
+This habit type centers around reaching a specific numerical target or goal within a set period.
 
-**Measurement:**
+### **Concept:**
+- **Goal-Oriented:** Aim to achieve a total number or target by the end of the day or week (e.g., walking 10,000 steps per day).
 
-- **Track Scheduled Activities:** Record how many times the jog was scheduled (e.g., 14 times a week).
-- **Adherence Measurement:** Track how often you adhered to the schedule (e.g., 12 out of 14 times).
-- **Time Adherence:** Track how closely you adhered to the scheduled time (e.g., within 15 minutes).
-
-## **Goal Habit:**
-A habit focused on achieving a long-term goal:
-
-- **Goal:** Routines aimed at reaching a specific goal (e.g., walking 10,000 steps daily or learning 5 new vocabulary words weekly).
-
-**Measurement:**
-
-- **Track Daily Progress:** Record daily steps taken against the 10,000-step goal.
-- **Weekly/Monthly Progress:** Measure progress towards a cumulative goal (e.g., 70,000 steps a week).
-- **Milestone Tracking:** Track milestones (e.g., reaching a total of 300,000 steps in a month).
-- **Feedback and Reinforcement:** Provide ongoing feedback on progress and celebrate milestones to reinforce motivation.
+### **Measurement:**
+- **Daily Tracking:** Record progress towards the goal on a daily basis (e.g., steps walked today).
+- **Cumulative Progress:** Measure and review progress over a week or month towards the overall goal (e.g., total steps in a week).
+- **Milestone Achievements:** Track and celebrate reaching key milestones related to the goal (e.g., reaching a monthly step count target).
+- **Progress Feedback:** Provide feedback on overall progress and celebrate achievements to maintain motivation (e.g., review if you hit your daily or weekly targets).
